@@ -1,6 +1,6 @@
 ---
 # defaults file for gh
-gh_ver: 2.106.0
+gh_ver: 2.106.1
 gh_mirror: https://github.com/cli/cli/releases/download
 gh_os_map:
   Linux: linux
@@ -2163,3 +2163,21 @@ gh_checksums:
     windows_386: sha256:de42e53d711a37640120692709693d0f51c461356b3b063d8c1d72220346333f
     # https://github.com/cli/cli/releases/download/v2.106.0/gh_2.106.0_windows_amd64.zip
     windows_amd64: sha256:d406f442ca0baa3d3e9c695e9cded1aa48e67dad3294b8947e5ab84f980b4844
+  # https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_checksums.txt
+  '2.106.1':
+    # https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_linux_386.tar.gz
+    linux_386: sha256:a7c0a195ec8eaca73c71042834d213f4c5819fbe614a3bca7765c38fd78a97e0
+    # https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_linux_amd64.tar.gz
+    linux_amd64: sha256:1bbab1a7006c882dcfb729ea48dd592958b0a681b38da26692018f941955266d
+    # https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_linux_arm64.tar.gz
+    linux_arm64: sha256:b661012cb007e5bb27ddc95946c1a4280d266f93af0c99cae7623b7480b72024
+    # https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_linux_armv6.tar.gz
+    linux_armv6: sha256:7a6ab1c03577e75601258d8f6ee9a1c48643f01d37330aab48412259fa75be5d
+    # https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_macOS_amd64.zip
+    macOS_amd64: sha256:58e9120d5a62718d5e9f467478e58177fe27a5764c421181742bcd10d961a5ba
+    # https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_macOS_arm64.zip
+    macOS_arm64: sha256:629e8b6ea3d0e915091e65ef6477515c839885eba7c188383dc8773702c746d1
+    # https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_windows_386.zip
+    windows_386: sha256:789f3b86d6799ef167b49d01b213db647304db2d18d823061dc40ad1bd02ebca
+    # https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_windows_amd64.zip
+    windows_amd64: sha256:13a7ffb0aee8d0a172a6749916dd6d7b6b5013d4c3b08ef0533c6be769f61425
