@@ -47,6 +47,6 @@ dl_ver() {
     dl "$ver" "$lchecksums" windows amd64 zip
 }
 
-for v in "${@:-2.106.1}"; do
+for v in "${@:-2.107.0}"; do
     dl_ver "$v"
 done
